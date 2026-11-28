@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary": "#ffffff", "secondary": "#565e74", "on-tertiary-fixed-variant": "#005320", "surface-container-lowest": "#ffffff", "surface-container-high": "#dee8ff", "on-surface": "#111c2d", "surface-container-highest": "#d8e3fb", "outline-variant": "#c3c6d7", "on-secondary-fixed-variant": "#3f465c", "surface": "#f9f9ff", "on-surface-variant": "#434655", "outline": "#737686", "surface-container": "#e7eeff", "inverse-primary": "#b4c5ff", "surface-bright": "#f9f9ff", "on-primary-container": "#eeefff", "on-primary-fixed-variant": "#003ea8", "secondary-fixed-dim": "#bec6e0", "on-background": "#111c2d", "primary-container": "#2563eb", "surface-container-low": "#f0f3ff", "on-tertiary-fixed": "#002109", "on-secondary-container": "#5c647a", "primary": "#004ac6", "error-container": "#ffdad6", "surface-tint": "#0053db", "tertiary-container": "#007f36", "on-secondary-fixed": "#131b2e", "surface-dim": "#cfdaf2", "primary-fixed": "#dbe1ff", "on-primary": "#ffffff", "secondary-container": "#dae2fd", "inverse-on-surface": "#ecf1ff", "error": "#ba1a1a", "tertiary-fixed": "#7ffc97", "secondary-fixed": "#dae2fd", "tertiary": "#006329", "inverse-surface": "#263143", "on-error": "#ffffff", "primary-fixed-dim": "#b4c5ff", "on-primary-fixed": "#00174b", "surface-variant": "#d8e3fb", "on-error-container": "#93000a", "tertiary-fixed-dim": "#62df7d", "on-secondary": "#ffffff", "background": "#f9f9ff", "on-tertiary-container": "#c7ffca" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "2rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "margin-mobile": "1rem", "space-lg": "1.5rem", "gutter": "1.5rem", "space-xl": "2rem", "space-md": "1rem", "gutter-mobile": "1rem" }, "fontFamily": { "headline-sm": ["Inter"], "headline-lg-mobile": ["Inter"], "body-sm": ["Inter"], "label-md": ["Inter"], "label-lg": ["Inter"], "headline-lg": ["Inter"], "label-sm": ["Inter"], "display-lg": ["Inter"], "body-md": ["Inter"], "body-lg": ["Inter"], "headline-md": ["Inter"], "display-lg-mobile": ["Inter"] }, "fontSize": { "headline-sm": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0em", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }], "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "display-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center gap-space-sm bg-surface-container-low"><div class="w-9 h-9 rounded-lg bg-primary flex items-center justify-center text-on-primary font-headline-sm text-headline-sm"><span class="material-symbols-outlined text-on-primary">school</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface leading-tight">E-School</span><span class="font-label-sm text-label-sm text-primary tracking-wide uppercase">Ethiopia • Admin</span></div></div><div class="px-space-md py-space-sm"><div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Institution</span><span class="font-label-md text-label-md text-on-surface font-medium truncate" title="Addis Ababa Central Academy (Bole Sub-City)">Addis Ababa Central Academy</span><span class="font-body-sm text-body-sm text-on-surface-variant">Bole Sub-City Campus</span></div></div><nav class="flex flex-col gap-1 px-space-md py-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-medium rounded-lg shadow-sm"><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="dashboard" href="#">Dashboard</a><a aria-current="page" class="flex items-center px-space-md py-space-sm transition-colors bg-primary-container text-on-primary-container font-medium rounded-lg shadow-sm" data-path="user-management" href="#">User Management</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="class-and-section-management" href="#">Class &amp; Section Management</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="student-management" href="#">Student Management</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="attendance-overview" href="#">Attendance Overview</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="attendance-history" href="#">Attendance History</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="reports" href="#">Reports</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="settings" href="#">Settings</a></nav></div><div class="p-space-md"><a class="flex items-center px-space-md py-space-sm rounded-lg text-error hover:bg-error-container hover:text-on-error-container transition-colors font-label-lg text-label-lg" data-path="logout" href="#">Logout</a></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md flex-1 max-w-xl"><div class="relative w-full max-w-md"><span class="material-symbols-outlined absolute left-space-sm top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span><input class="w-full h-10 pl-10 pr-space-md rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant text-body-md font-body-md outline-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="Search users, students, classes..." type="search"/></div></div><div class="flex items-center gap-space-md"><button class="w-9 h-9 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors relative" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-space-sm pl-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden sm:flex flex-col"><span class="font-label-md text-label-md text-on-surface leading-none">Abebe Kebede</span><span class="font-label-sm text-label-sm text-on-surface-variant">Super Administrator</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="px-space-lg py-space-xl flex flex-col gap-space-lg">
+<!-- Top Action & Overview Header -->
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<span>School Administration</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-primary font-medium">User Management</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-1">User Management</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Manage teacher and student accounts across your school.</p>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+<button class="h-10 px-space-md bg-surface-container-lowest text-on-surface font-label-lg text-label-lg rounded-lg shadow-sm hover:bg-surface-container-low transition-colors flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">file_download</span>
+<span>Export CSV</span>
+</button>
+<button class="h-10 px-space-md bg-surface-container-lowest text-on-surface font-label-lg text-label-lg rounded-lg shadow-sm hover:bg-surface-container-low transition-colors flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">upload_file</span>
+<span>Batch Import</span>
+</button>
+<button class="h-10 px-space-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg rounded-lg shadow-sm transition-all flex items-center gap-2" id="openModalBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">person_add</span>
+<span>Add New User</span>
+</button>
+</div>
+</div>
+<!-- Confirmation / Notification Alert Notice -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex items-start justify-between gap-space-md shadow-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px] mt-0.5">verified_user</span>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">Institutional Directory Policy</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-primary-fixed-variant font-label-sm text-label-sm">Ethiopian Academic Registry 2024/25</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Suspending an account instantly revokes active portal sessions while securely preserving all past attendance logs and classroom registers.
+          </p>
+</div>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface p-1" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- 4 User Statistics KPI Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-space-md">
+<!-- Total Users -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Total Users</span>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">group</span>
+</div>
+</div>
+<div class="mt-space-md">
+<div class="font-display-lg text-display-lg text-on-surface tracking-tight">1,518</div>
+<div class="flex items-center gap-1.5 mt-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-tertiary text-[16px]">domain</span>
+<span>Across 42 Classrooms &amp; 8 Depts</span>
+</div>
+</div>
+</div>
+<!-- Active Users -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Active Users</span>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[22px]">how_to_reg</span>
+</div>
+</div>
+<div class="mt-space-md">
+<div class="flex items-baseline gap-space-sm">
+<span class="font-display-lg text-display-lg text-on-surface tracking-tight">1,482</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm font-semibold">97.6%</span>
+</div>
+<div class="flex items-center gap-1.5 mt-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span>Active authenticated accounts</span>
+</div>
+</div>
+</div>
+<!-- Teachers -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Teachers</span>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">badge</span>
+</div>
+</div>
+<div class="mt-space-md">
+<div class="font-display-lg text-display-lg text-on-surface tracking-tight">86</div>
+<div class="flex items-center gap-1.5 mt-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[16px]">school</span>
+<span>Active faculty &amp; homeroom advisors</span>
+</div>
+</div>
+</div>
+<!-- Students -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Students</span>
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">diversity_3</span>
+</div>
+</div>
+<div class="mt-space-md">
+<div class="font-display-lg text-display-lg text-on-surface tracking-tight">1,420</div>
+<div class="flex items-center gap-1.5 mt-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-secondary text-[16px]">auto_stories</span>
+<span>Enrolled Grades 9–12</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Filter & Control Toolbar -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-md">
+<!-- Tabs for roles -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pb-space-sm bg-surface-container-lowest">
+<div class="flex items-center gap-1 p-1 bg-surface-container-low rounded-lg">
+<button class="px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md shadow-sm transition-all flex items-center gap-1.5" type="button">
+<span>All Users</span>
+<span class="px-1.5 py-0.2 rounded-full bg-white/20 text-on-primary font-label-sm text-label-sm">1,518</span>
+</button>
+<button class="px-space-md py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all font-label-md text-label-md flex items-center gap-1.5" type="button">
+<span>Teachers</span>
+<span class="px-1.5 py-0.2 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">86</span>
+</button>
+<button class="px-space-md py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all font-label-md text-label-md flex items-center gap-1.5" type="button">
+<span>Students</span>
+<span class="px-1.5 py-0.2 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">1,420</span>
+</button>
+<button class="px-space-md py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all font-label-md text-label-md flex items-center gap-1.5" type="button">
+<span>Administrators</span>
+<span class="px-1.5 py-0.2 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">12</span>
+</button>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+<span>Directory synchronized 3 mins ago</span>
+</div>
+</div>
+<!-- Search & Filters Row -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-sm">
+<!-- Live Search -->
+<div class="md:col-span-5 relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full h-10 pl-10 pr-space-md bg-surface-container-low rounded-lg text-on-surface placeholder:text-on-surface-variant text-body-md font-body-md focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary outline-none transition-all" placeholder="Search by name, email, or @username..." type="text"/>
+</div>
+<!-- Account Status Filter -->
+<div class="md:col-span-3">
+<div class="relative">
+<select class="w-full h-10 px-space-md pr-8 bg-surface-container-low rounded-lg text-on-surface text-body-md font-body-md appearance-none outline-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all">
+<option value="all">Status: All (1,518)</option>
+<option value="active">Active (1,482)</option>
+<option value="pending">Pending Verification (24)</option>
+<option value="suspended">Suspended (12)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px] pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Grade / Department Filter -->
+<div class="md:col-span-2">
+<div class="relative">
+<select class="w-full h-10 px-space-md pr-8 bg-surface-container-low rounded-lg text-on-surface text-body-md font-body-md appearance-none outline-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all">
+<option value="all">All Grades / Depts</option>
+<option value="gr9">Grade 9</option>
+<option value="gr10">Grade 10</option>
+<option value="gr11">Grade 11</option>
+<option value="gr12">Grade 12</option>
+<option value="bio">Natural Sciences</option>
+<option value="math">Mathematics</option>
+<option value="lang">Language Dept</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px] pointer-events-none">filter_alt</span>
+</div>
+</div>
+<!-- Sort By -->
+<div class="md:col-span-2">
+<div class="relative">
+<select class="w-full h-10 px-space-md pr-8 bg-surface-container-low rounded-lg text-on-surface text-body-md font-body-md appearance-none outline-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all">
+<option value="newest">Sort: Newest First</option>
+<option value="oldest">Sort: Oldest First</option>
+<option value="name_asc">Name: A to Z</option>
+<option value="name_desc">Name: Z to A</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px] pointer-events-none">sort</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Users Table Ledger -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low h-10 text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="px-space-md py-2 w-12 text-center">
+<input class="rounded w-4 h-4 text-primary focus:ring-primary" type="checkbox"/>
+</th>
+<th class="px-space-md py-2 font-medium">User Profile</th>
+<th class="px-space-md py-2 font-medium">Email / Contact</th>
+<th class="px-space-md py-2 font-medium">Role &amp; Class/Dept</th>
+<th class="px-space-md py-2 font-medium">Status</th>
+<th class="px-space-md py-2 font-medium">Created On</th>
+<th class="px-space-md py-2 font-medium text-right pr-space-lg">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low font-body-md text-body-md text-on-surface">
+<!-- Row 1: Rahel Tadesse (Teacher) -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="px-space-md py-3 text-center">
+<input class="rounded w-4 h-4 text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="px-space-md py-3">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-fixed font-headline-sm text-headline-sm flex items-center justify-center shrink-0">
+                    RT
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Ms. Rahel Tadesse</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">@rahel.t</span>
+</div>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium truncate">rahel.t@eschool.edu.et</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">+251 91 123 4567</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col gap-1 items-start">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">school</span> Teacher
+                  </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Biology • Homeroom 10-B</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Active
+                </span>
+</td>
+<td class="px-space-md py-3 text-on-surface-variant font-body-sm text-body-sm">
+                Sep 01, 2024
+              </td>
+<td class="px-space-md py-3 text-right pr-space-lg">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="View Details" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="Edit Profile" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="More Options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: Dawit Haile Selassie (Student) -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="px-space-md py-3 text-center">
+<input class="rounded w-4 h-4 text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="px-space-md py-3">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed text-on-primary-fixed font-headline-sm text-headline-sm flex items-center justify-center shrink-0">
+                    DH
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Dawit Haile Selassie</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">@dawit.haile • ID: ETH-9082</span>
+</div>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium truncate">dawit.h@eschool.edu.et</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">Guardian: +251 92 334 8812</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col gap-1 items-start">
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">person</span> Student
+                  </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Grade 10 • Section B</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Active
+                </span>
+</td>
+<td class="px-space-md py-3 text-on-surface-variant font-body-sm text-body-sm">
+                Oct 15, 2024
+              </td>
+<td class="px-space-md py-3 text-right pr-space-lg">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="View Details" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="Edit Profile" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="More Options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: Bethlehem Girma Tadesse (Student) -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="px-space-md py-3 text-center">
+<input class="rounded w-4 h-4 text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="px-space-md py-3">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface font-headline-sm text-headline-sm flex items-center justify-center shrink-0">
+                    BG
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Bethlehem Girma Tadesse</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">@bethlehem.g • ID: ETH-8819</span>
+</div>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium truncate">bethlehem.g@eschool.edu.et</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">Guardian: +251 91 445 9901</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col gap-1 items-start">
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">person</span> Student
+                  </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Grade 12 • Section A</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Active
+                </span>
+</td>
+<td class="px-space-md py-3 text-on-surface-variant font-body-sm text-body-sm">
+                Oct 14, 2024
+              </td>
+<td class="px-space-md py-3 text-right pr-space-lg">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="View Details" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="Edit Profile" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="More Options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: Kassahun Desta (Teacher) -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="px-space-md py-3 text-center">
+<input class="rounded w-4 h-4 text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="px-space-md py-3">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-fixed font-headline-sm text-headline-sm flex items-center justify-center shrink-0">
+                    KD
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Mr. Kassahun Desta</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">@kassahun.d</span>
+</div>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium truncate">kassahun.d@eschool.edu.et</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">+251 91 228 1190</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col gap-1 items-start">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">school</span> Teacher
+                  </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Mathematics • Homeroom 12-A</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Active
+                </span>
+</td>
+<td class="px-space-md py-3 text-on-surface-variant font-body-sm text-body-sm">
+                Aug 28, 2024
+              </td>
+<td class="px-space-md py-3 text-right pr-space-lg">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="View Details" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="Edit Profile" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="More Options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5: Natnael Getachew (Pending Student) -->
+<tr class="hover:bg-surface-container-low/60 transition-colors bg-surface-container-low/20">
+<td class="px-space-md py-3 text-center">
+<input class="rounded w-4 h-4 text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="px-space-md py-3">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant font-headline-sm text-headline-sm flex items-center justify-center shrink-0">
+                    NG
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Natnael Getachew</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">@natnael.g • ID: ETH-9140</span>
+</div>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium truncate">natnael.g@eschool.edu.et</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">Guardian: +251 93 456 0192</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col gap-1 items-start">
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">person</span> Student
+                  </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Grade 9 • Section A</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col items-start gap-1">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-medium">
+<span class="material-symbols-outlined text-secondary text-[14px]">schedule</span> Pending Verification
+                  </span>
+<button class="text-primary hover:underline font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[12px]">send</span> Resend Link
+                  </button>
+</div>
+</td>
+<td class="px-space-md py-3 text-on-surface-variant font-body-sm text-body-sm">
+                Oct 24, 2024
+              </td>
+<td class="px-space-md py-3 text-right pr-space-lg">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="View Details" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="Edit Profile" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="More Options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 6: Almaz Tadesse Mengesha (Teacher) -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="px-space-md py-3 text-center">
+<input class="rounded w-4 h-4 text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="px-space-md py-3">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-fixed font-headline-sm text-headline-sm flex items-center justify-center shrink-0">
+                    AM
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Ms. Almaz Tadesse Mengesha</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">@almaz.t</span>
+</div>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium truncate">almaz.m@eschool.edu.et</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">+251 92 654 3210</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col gap-1 items-start">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">school</span> Teacher
+                  </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Chemistry • Grade 10 Lead</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Active
+                </span>
+</td>
+<td class="px-space-md py-3 text-on-surface-variant font-body-sm text-body-sm">
+                Sep 05, 2024
+              </td>
+<td class="px-space-md py-3 text-right pr-space-lg">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="View Details" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="Edit Profile" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="More Options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 7: Yonas Bekele Wolde (Suspended Student) -->
+<tr class="hover:bg-surface-container-low/60 transition-colors bg-error-container/20">
+<td class="px-space-md py-3 text-center">
+<input class="rounded w-4 h-4 text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="px-space-md py-3">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-error-container text-error font-headline-sm text-headline-sm flex items-center justify-center shrink-0">
+                    YW
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Yonas Bekele Wolde</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">@yonas.b • ID: ETH-7721</span>
+</div>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium truncate">yonas.b@eschool.edu.et</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">Guardian: +251 91 190 8274</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col gap-1 items-start">
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">person</span> Student
+                  </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Grade 11 • Section C</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-medium">
+<span class="material-symbols-outlined text-error text-[14px]">error</span> Suspended
+                </span>
+</td>
+<td class="px-space-md py-3 text-on-surface-variant font-body-sm text-body-sm">
+                Oct 02, 2024
+              </td>
+<td class="px-space-md py-3 text-right pr-space-lg">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="View Details" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-tertiary hover:bg-tertiary-fixed transition-colors" title="Reactivate Account" type="button">
+<span class="material-symbols-outlined text-[18px]">replay</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="More Options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 8: Selamawit Desta Assefa (Student) -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="px-space-md py-3 text-center">
+<input class="rounded w-4 h-4 text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="px-space-md py-3">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed text-on-primary-fixed font-headline-sm text-headline-sm flex items-center justify-center shrink-0">
+                    SA
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Selamawit Desta Assefa</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">@selamawit.d • ID: ETH-8824</span>
+</div>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium truncate">selamawit.d@eschool.edu.et</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">Guardian: +251 94 512 8763</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<div class="flex flex-col gap-1 items-start">
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">person</span> Student
+                  </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Grade 12 • Section C</span>
+</div>
+</td>
+<td class="px-space-md py-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Active
+                </span>
+</td>
+<td class="px-space-md py-3 text-on-surface-variant font-body-sm text-body-sm">
+                Oct 10, 2024
+              </td>
+<td class="px-space-md py-3 text-right pr-space-lg">
+<div class="inline-flex items-center gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="View Details" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" title="Edit Profile" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="More Options" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination Footer -->
+<div class="px-space-lg py-space-md bg-surface-container-low/50 flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-2">
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+            Showing <strong class="text-on-surface font-semibold">1 to 8</strong> of <strong class="text-on-surface font-semibold">1,518</strong> accounts
+          </span>
+<span class="text-outline-variant">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Per page:</span>
+<select class="h-8 px-2 rounded-lg bg-surface-container-lowest text-on-surface text-body-sm font-body-sm outline-none">
+<option>8</option>
+<option>20</option>
+<option>50</option>
+<option>100</option>
+</select>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-9 h-9 rounded-lg bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:text-on-surface shadow-sm disabled:opacity-50" disabled="" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-9 h-9 rounded-lg bg-primary text-on-primary font-label-md text-label-md shadow-sm" type="button">
+            1
+          </button>
+<button class="w-9 h-9 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-md text-label-md shadow-sm" type="button">
+            2
+          </button>
+<button class="w-9 h-9 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-md text-label-md shadow-sm" type="button">
+            3
+          </button>
+<span class="px-2 text-on-surface-variant font-label-md text-label-md">...</span>
+<button class="w-9 h-9 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-md text-label-md shadow-sm" type="button">
+            190
+          </button>
+<button class="w-9 h-9 rounded-lg bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:text-on-surface shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Role-Adaptive "+ Add New User" Modal Overlay -->
+<div class="hidden fixed inset-0 z-50 bg-on-surface/40 backdrop-blur-sm flex items-center justify-center p-4" id="addUserModal">
+<div class="bg-surface-container-lowest rounded-xl shadow-xl w-full max-w-2xl max-h-[942px] overflow-y-auto flex flex-col">
+<!-- Modal Header -->
+<div class="px-space-lg py-space-md bg-surface-container-low flex items-center justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold">Create New User Account</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Provision institutional credentials for teachers or enrolled students.</p>
+</div>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors" id="closeModalBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Modal Body -->
+<div class="p-space-lg flex flex-col gap-space-lg">
+<!-- Role Selection Segmented Control -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface font-medium">Select Account Role</label>
+<div class="grid grid-cols-2 gap-space-sm p-1 bg-surface-container-low rounded-lg">
+<button class="py-2.5 px-space-md rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-sm transition-all flex items-center justify-center gap-2" id="btnRoleStudent" type="button">
+<span class="material-symbols-outlined text-[18px]">school</span>
+<span>Student (Learner)</span>
+</button>
+<button class="py-2.5 px-space-md rounded-lg text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-all flex items-center justify-center gap-2" id="btnRoleTeacher" type="button">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+<span>Teacher (Faculty)</span>
+</button>
+</div>
+</div>
+<!-- Shared Core Fields -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Full Name (English / Ge'ez)</label>
+<input class="h-10 px-space-md bg-surface-container-low rounded-lg text-on-surface placeholder:text-on-surface-variant text-body-md font-body-md focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary outline-none" id="inputFullName" placeholder="e.g. Aster Belayneh" type="text" value="Aster Belayneh"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Canonical Username</label>
+<div class="relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant font-label-md text-label-md">@</span>
+<input class="w-full h-10 pl-8 pr-space-md bg-surface-container-low rounded-lg text-on-surface text-body-md font-body-md focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary outline-none" id="inputUsername" type="text" value="aster.b"/>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Institutional Email Address</label>
+<input class="h-10 px-space-md bg-surface-container-low rounded-lg text-on-surface text-body-md font-body-md focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary outline-none" id="inputEmail" placeholder="user@eschool.edu.et" type="email" value="aster.b@eschool.edu.et"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Temporary Password Token</label>
+<div class="relative flex items-center">
+<input class="w-full h-10 px-space-md pr-24 bg-surface-container-low rounded-lg font-mono text-body-sm text-on-surface outline-none select-all" readonly="" type="text" value="ETH-SEC-9842"/>
+<button class="absolute right-1 top-1 bottom-1 px-2.5 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-primary font-label-sm text-label-sm font-medium transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">refresh</span>
+<span>Generate</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Role-Specific Fields: Student Mode -->
+<div class="flex flex-col gap-space-md bg-surface-container-low/40 p-space-md rounded-xl" id="studentFields">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-[16px]">how_to_reg</span>
+<span>Student Enrollment Specifications</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Assigned Class &amp; Section</label>
+<select class="h-10 px-space-md bg-surface-container-lowest rounded-lg text-on-surface text-body-md font-body-md outline-none focus:ring-2 focus:ring-primary">
+<option>Grade 10 - Section B</option>
+<option>Grade 10 - Section A</option>
+<option>Grade 9 - Section A</option>
+<option>Grade 11 - Natural Science</option>
+<option>Grade 12 - Section A</option>
+</select>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Student ID / FAYDA National ID</label>
+<input class="h-10 px-space-md bg-surface-container-lowest rounded-lg text-on-surface text-body-md font-body-md outline-none focus:ring-2 focus:ring-primary" placeholder="e.g. ETH-9204 / FYD-77189" type="text" value="ETH-9481"/>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Primary Guardian Emergency Contact Phone</label>
+<input class="h-10 px-space-md bg-surface-container-lowest rounded-lg text-on-surface text-body-md font-body-md outline-none focus:ring-2 focus:ring-primary" placeholder="+251 9XX XXX XXX" type="tel" value="+251 91 382 9940"/>
+</div>
+</div>
+<!-- Role-Specific Fields: Teacher Mode (Initially hidden) -->
+<div class="hidden flex flex-col gap-space-md bg-surface-container-low/40 p-space-md rounded-xl" id="teacherFields">
+<div class="flex items-center gap-2 text-secondary font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-[16px]">work</span>
+<span>Faculty Academic Assignments</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Academic Department</label>
+<select class="h-10 px-space-md bg-surface-container-lowest rounded-lg text-on-surface text-body-md font-body-md outline-none focus:ring-2 focus:ring-primary">
+<option>Natural Sciences (Biology/Chemistry)</option>
+<option>Mathematics Department</option>
+<option>Social Sciences</option>
+<option>Languages &amp; Literature</option>
+</select>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Assigned Homeroom</label>
+<select class="h-10 px-space-md bg-surface-container-lowest rounded-lg text-on-surface text-body-md font-body-md outline-none focus:ring-2 focus:ring-primary">
+<option>None (Subject Specialist Only)</option>
+<option>Grade 9-A Homeroom Advisor</option>
+<option>Grade 10-B Homeroom Advisor</option>
+<option>Grade 12-A Homeroom Advisor</option>
+</select>
+</div>
+</div>
+</div>
+<!-- Provisioning Checkbox Options -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<label class="flex items-center gap-space-sm cursor-pointer select-none">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Send activation instructions and credentials via Email</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer select-none">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Require password update immediately upon first institutional sign-in</span>
+</label>
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="px-space-lg py-space-md bg-surface-container-low flex items-center justify-end gap-space-sm">
+<button class="h-10 px-space-md rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-colors font-label-lg text-label-lg" id="cancelModalBtn" type="button">
+          Cancel
+        </button>
+<button class="h-10 px-space-lg rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg shadow-sm transition-all flex items-center gap-2" id="submitProvisionBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">how_to_reg</span>
+<span>Create &amp; Provision User</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Interactive Client-side Script -->
+<script>
+    (function() {
+      const openModalBtn = document.getElementById('openModalBtn');
+      const closeModalBtn = document.getElementById('closeModalBtn');
+      const cancelModalBtn = document.getElementById('cancelModalBtn');
+      const addUserModal = document.getElementById('addUserModal');
+      const btnRoleStudent = document.getElementById('btnRoleStudent');
+      const btnRoleTeacher = document.getElementById('btnRoleTeacher');
+      const studentFields = document.getElementById('studentFields');
+      const teacherFields = document.getElementById('teacherFields');
+      const submitProvisionBtn = document.getElementById('submitProvisionBtn');
+
+      function openModal() {
+        if (addUserModal) {
+          addUserModal.classList.remove('hidden');
+        }
+      }
+
+      function closeModal() {
+        if (addUserModal) {
+          addUserModal.classList.add('hidden');
+        }
+      }
+
+      if (openModalBtn) openModalBtn.addEventListener('click', openModal);
+      if (closeModalBtn) closeModalBtn.addEventListener('click', closeModal);
+      if (cancelModalBtn) cancelModalBtn.addEventListener('click', closeModal);
+
+      // Close modal on backdrop click
+      if (addUserModal) {
+        addUserModal.addEventListener('click', (e) => {
+          if (e.target === addUserModal) {
+            closeModal();
+          }
+        });
+      }
+
+      // Role switcher behavior
+      if (btnRoleStudent && btnRoleTeacher && studentFields && teacherFields) {
+        btnRoleStudent.addEventListener('click', () => {
+          btnRoleStudent.className = 'py-2.5 px-space-md rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-sm transition-all flex items-center justify-center gap-2';
+          btnRoleTeacher.className = 'py-2.5 px-space-md rounded-lg text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-all flex items-center justify-center gap-2';
+          studentFields.classList.remove('hidden');
+          teacherFields.classList.add('hidden');
+        });
+
+        btnRoleTeacher.addEventListener('click', () => {
+          btnRoleTeacher.className = 'py-2.5 px-space-md rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-sm transition-all flex items-center justify-center gap-2';
+          btnRoleStudent.className = 'py-2.5 px-space-md rounded-lg text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-all flex items-center justify-center gap-2';
+          teacherFields.classList.remove('hidden');
+          studentFields.classList.add('hidden');
+        });
+      }
+
+      // Quick simulated submit toast feedback
+      if (submitProvisionBtn) {
+        submitProvisionBtn.addEventListener('click', () => {
+          const originalText = submitProvisionBtn.innerHTML;
+          submitProvisionBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">progress_activity</span> Provisioning...';
+          setTimeout(() => {
+            submitProvisionBtn.innerHTML = originalText;
+            closeModal();
+          }, 600);
+        });
+      }
+    })();
+  </script>
+</div></main></div></body></html>

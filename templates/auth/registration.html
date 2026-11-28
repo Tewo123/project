@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "outline-variant": "#c3c6d7",
+        "surface": "#f9f9ff",
+        "surface-container": "#e7eeff",
+        "surface-dim": "#cfdaf2",
+        "on-background": "#111c2d",
+        "background": "#f9f9ff",
+        "on-primary-container": "#eeefff",
+        "surface-bright": "#f9f9ff",
+        "on-surface": "#111c2d",
+        "on-tertiary-fixed": "#002109",
+        "primary-fixed": "#dbe1ff",
+        "primary-fixed-dim": "#b4c5ff",
+        "tertiary-container": "#007f36",
+        "inverse-on-surface": "#ecf1ff",
+        "tertiary-fixed": "#7ffc97",
+        "error": "#ba1a1a",
+        "error-container": "#ffdad6",
+        "on-surface-variant": "#434655",
+        "surface-container-highest": "#d8e3fb",
+        "outline": "#737686",
+        "on-error": "#ffffff",
+        "primary-container": "#2563eb",
+        "tertiary-fixed-dim": "#62df7d",
+        "surface-tint": "#0053db",
+        "tertiary": "#006329",
+        "secondary": "#565e74",
+        "on-tertiary-container": "#c7ffca",
+        "secondary-fixed-dim": "#bec6e0",
+        "secondary-fixed": "#dae2fd",
+        "surface-container-low": "#f0f3ff",
+        "on-primary": "#ffffff",
+        "inverse-surface": "#263143",
+        "on-tertiary-fixed-variant": "#005320",
+        "on-tertiary": "#ffffff",
+        "secondary-container": "#dae2fd",
+        "on-secondary": "#ffffff",
+        "surface-container-high": "#dee8ff",
+        "on-secondary-fixed-variant": "#3f465c",
+        "on-error-container": "#93000a",
+        "on-primary-fixed": "#00174b",
+        "primary": "#004ac6",
+        "on-primary-fixed-variant": "#003ea8",
+        "inverse-primary": "#b4c5ff",
+        "surface-container-lowest": "#ffffff",
+        "on-secondary-fixed": "#131b2e",
+        "surface-variant": "#d8e3fb",
+        "on-secondary-container": "#5c647a"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "gutter": "1.5rem",
+        "margin": "2rem",
+        "space-md": "1rem",
+        "gutter-mobile": "1rem",
+        "space-lg": "1.5rem",
+        "space-xs": "0.25rem",
+        "space-xl": "2rem",
+        "margin-mobile": "1rem",
+        "space-sm": "0.5rem"
+      },
+      "fontFamily": {
+        "label-sm": ["Inter"],
+        "display-lg-mobile": ["Inter"],
+        "headline-md": ["Inter"],
+        "label-lg": ["Inter"],
+        "headline-lg": ["Inter"],
+        "body-sm": ["Inter"],
+        "body-lg": ["Inter"],
+        "label-md": ["Inter"],
+        "display-lg": ["Inter"],
+        "headline-sm": ["Inter"],
+        "body-md": ["Inter"],
+        "headline-lg-mobile": ["Inter"]
+      },
+      "fontSize": {
+        "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600"}],
+        "display-lg-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+        "headline-md": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+        "headline-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "600"}],
+        "body-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0em", "fontWeight": "400"}],
+        "body-lg": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+        "display-lg": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+        "headline-sm": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600"}],
+        "body-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400"}],
+        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+      }
+    }
+  }
+}</script></head><body class="bg-surface font-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-on-primary font-headline-sm text-headline-sm shadow-sm"><span class="material-symbols-outlined text-[24px]">school</span></div><div><span class="block font-headline-sm text-headline-sm text-on-surface leading-tight tracking-tight">E-School Ethiopia</span><span class="block font-label-sm text-label-sm text-on-surface-variant">National Education Cloud</span></div></div><div class="hidden xl:flex items-center gap-space-xs px-space-sm py-space-xs bg-surface-container rounded-full"><span class="material-symbols-outlined text-primary text-[16px]">verified</span><span class="font-label-sm text-label-sm text-on-surface">FDRE Ministry of Education Certified</span></div></div><nav class="hidden lg:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-medium rounded-lg"><a class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="dashboard" href="#">Dashboard</a><a aria-current="page" class="px-space-md py-space-sm transition-all bg-primary-container text-on-primary-container font-medium rounded-lg" data-path="user-registration" href="#">User Registration</a><a class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="student-directory" href="#">Student Directory</a><a class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="teacher-staff" href="#">Teacher Staff</a><a class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="academic-records" href="#">Academic Records</a><a class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="settings" href="#">Settings</a></nav><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-space-xs bg-surface-container-low rounded-full"><span class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface-variant">National SIS Live</span></div><button class="relative p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="h-8 w-px bg-surface-container-highest hidden sm:block"></div><div class="flex items-center gap-space-sm"><div class="text-right hidden sm:block"><div class="flex items-center justify-end gap-space-xs"><span class="font-label-sm text-label-sm font-semibold text-on-surface">School IT Registrar</span><span class="px-1.5 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-[10px]">Admin</span></div><span class="block font-body-sm text-body-sm text-on-surface-variant">Addis Ababa Region</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<div class="w-full px-margin py-space-lg flex flex-col gap-space-xl">
+<!-- Header Section with Breadcrumb & Quick Actions -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm pb-space-sm border-b border-surface-container-high">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<span class="hover:text-primary cursor-pointer transition-colors">Institutional Administration</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="hover:text-primary cursor-pointer transition-colors">User Management</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-semibold">Register New Account</span>
+</div>
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 bg-surface-container rounded-full self-start md:self-auto">
+<span class="material-symbols-outlined text-[15px] text-tertiary">lock</span>
+<span class="font-label-sm text-label-sm text-on-surface">Administrator Access Only • Logged in as IT Registrar Abebe Kebede</span>
+</div>
+</div>
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-space-lg">
+<div class="space-y-1">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">User Registration & Account Provisioning</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+            Issue new institutional credentials and assign system roles across administrator, teaching staff, and enrolled students with national SIS synchronization.
+          </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+<button class="inline-flex items-center gap-space-xs px-space-md py-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">download</span>
+<span>Download Template (.CSV)</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-md py-2.5 rounded-lg bg-surface-container text-primary hover:bg-primary-fixed transition-colors font-label-lg text-label-lg font-semibold shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">upload_file</span>
+<span>Batch Import Users</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Main Content Grid -->
+<div class="w-full grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT COLUMN: Account Setup Form (8 Cols) -->
+<form class="lg:col-span-8 flex flex-col gap-space-lg" id="registrationForm">
+<div class="hidden p-space-sm rounded-lg bg-error-container text-on-error-container font-label-md text-label-md" id="registrationStatus" role="alert"></div>
+<!-- Step 1: Role Selection & Authorization -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label-sm text-label-sm font-bold">1</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Role Selection & System Authorization</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Select the privilege tier and organizational category for this account.</p>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-surface-container text-primary font-label-sm">Mandatory</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md pt-space-xs" id="rolePickerGroup">
+<!-- Student Option (Default Active) -->
+<label class="relative flex flex-col p-space-md rounded-xl cursor-pointer transition-all bg-surface-container-low border-2 border-primary-container shadow-sm hover:shadow-md role-card" data-role="student">
+<input checked="" class="sr-only" name="account_role" type="radio" value="student"/>
+<div class="flex items-center justify-between mb-space-sm">
+<div class="w-9 h-9 rounded-lg bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[20px]">school</span>
+</div>
+<div class="w-5 h-5 rounded-full bg-primary text-on-primary flex items-center justify-center role-check-indicator">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface">Student</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Enrolled learner, digital gradebook access, course materials & attendance ledger tracking.</p>
+<span class="mt-space-md font-label-sm text-label-sm text-primary font-semibold flex items-center gap-1">
+<span>SIS Tier: Enrolled Learner</span>
+</span>
+</label>
+<!-- Teacher / Instructor Option -->
+<label class="relative flex flex-col p-space-md rounded-xl cursor-pointer transition-all bg-surface-container-lowest border-2 border-surface-container hover:border-primary-fixed shadow-sm hover:shadow-md role-card" data-role="teacher">
+<input class="sr-only" name="account_role" type="radio" value="teacher"/>
+<div class="flex items-center justify-between mb-space-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[20px]">psychology</span>
+</div>
+<div class="w-5 h-5 rounded-full bg-surface-container-high text-transparent flex items-center justify-center role-check-indicator">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface">Teacher / Staff</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Classroom assignment, continuous assessment, rosters & parent communications portal.</p>
+<span class="mt-space-md font-label-sm text-label-sm text-secondary font-semibold flex items-center gap-1">
+<span>SIS Tier: Academic Faculty</span>
+</span>
+</label>
+<!-- Administrator Option -->
+<label aria-disabled="true" class="relative flex flex-col p-space-md rounded-xl cursor-not-allowed transition-all bg-surface-container-lowest border-2 border-surface-container shadow-sm opacity-75" data-role="admin">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[20px]">admin_panel_settings</span>
+</div>
+<div class="w-5 h-5 rounded-full bg-surface-container-high text-transparent flex items-center justify-center role-check-indicator">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface">Administrator</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Administrator accounts are created by an existing administrator and cannot be registered publicly.</p>
+<span class="mt-space-md font-label-sm text-label-sm text-secondary font-semibold flex items-center gap-1">
+<span>Public registration unavailable</span>
+</span>
+</label>
+</div>
+</section>
+<!-- Step 2: Personal & Identity Information -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label-sm text-label-sm font-bold">2</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Personal & National Identity Verification</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Synchronized with Ethiopian National ID (FAYDA) and regional registry standards.</p>
+</div>
+</div>
+<div class="flex items-center gap-1 text-tertiary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<span>FAYDA API Online</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-space-xs">
+<!-- Full Name in English -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold flex items-center justify-between">
+<span>Full Name (Latin Script) *</span>
+<span class="text-on-surface-variant font-body-sm text-[11px]">Given, Father, Grandfather</span>
+</label>
+<div class="relative">
+<input class="w-full h-11 px-3.5 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all" id="nameEnglish" placeholder="e.g. Dawit Haile Selassie" required="" type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-3 text-[18px] text-outline">badge</span>
+</div>
+</div>
+<!-- Full Name in Amharic / Ge'ez script -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold flex items-center justify-between">
+<span>የሙሉ ስም (በግዕዝ ፊደላት) *</span>
+<span class="text-on-surface-variant font-body-sm text-[11px]">Amharic Transcript</span>
+</label>
+<div class="relative">
+<input class="w-full h-11 px-3.5 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all" id="nameAmharic" placeholder="ለምሳሌ፡ ዳዊት ኃይለሥላሴ" required="" type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-3 text-[18px] text-outline">translate</span>
+</div>
+</div>
+<!-- National SIS ID / FAYDA ID -->
+<div class="flex flex-col gap-1.5" id="faydaField">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold flex items-center justify-between">
+<span>National FAYDA ID / SIS Number *</span>
+<span class="text-tertiary font-label-sm text-[11px]">Verified Match</span>
+</label>
+<div class="relative">
+<input class="w-full h-11 px-3.5 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all font-mono" id="faydaId" placeholder="Enter your Fayda ID" type="text"/>
+<button class="absolute right-2 top-2 px-2 py-1 rounded bg-surface-container text-primary font-label-sm text-[11px] font-semibold hover:bg-surface-container-high transition-colors" type="button">
+                  Verify ID
+                </button>
+</div>
+</div>
+<!-- Gender Dropdown -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">Gender *</label>
+<div class="relative">
+<select class="w-full h-11 px-3.5 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md appearance-none focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all cursor-pointer">
+<option selected="" value="male">Male (ወንድ)</option>
+<option value="female">Female (ሴት)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 text-[20px] text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Date of Birth with Calendar Toggle -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">Date of Birth *</label>
+<div class="flex items-center p-0.5 rounded-md bg-surface-container font-label-sm text-[11px]">
+<button class="px-2 py-0.5 rounded bg-primary text-on-primary font-semibold shadow-xs" id="btnCalEc" type="button">E.C. (ዓ.ም)</button>
+<button class="px-2 py-0.5 rounded text-on-surface-variant font-medium" id="btnCalGc" type="button">G.C.</button>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-space-xs">
+<input class="h-11 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-center focus:outline-none focus:ring-2 focus:ring-primary/30" max="30" min="1" placeholder="Day (14)" type="number" value="14"/>
+<select class="h-11 px-2 rounded-lg bg-surface-container-low text-on-surface font-body-md focus:outline-none focus:ring-2 focus:ring-primary/30">
+<option value="1">መስከረም (Meskerem)</option>
+<option value="2">ጥቅምት (Tikimt)</option>
+<option selected="" value="3">ኅዳር (Hidar)</option>
+<option value="4">ታኅሣሥ (Tahsas)</option>
+<option value="5">ጥር (Tir)</option>
+<option value="6">የካቲት (Yekatit)</option>
+<option value="7">መጋቢት (Megabit)</option>
+<option value="8">ሚያዝያ (Miyazya)</option>
+<option value="9">ግንቦት (Ginbot)</option>
+<option value="10">ሰኔ (Sene)</option>
+<option value="11">ሐምሌ (Hamle)</option>
+<option value="12">ነሐሴ (Nehase)</option>
+<option value="13">ጳጉሜን (Pagume)</option>
+</select>
+<input class="h-11 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-center focus:outline-none focus:ring-2 focus:ring-primary/30 font-mono" max="2016" min="1950" placeholder="Year (2007)" type="number" value="2007"/>
+</div>
+</div>
+<!-- Contact Phone (+251) -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">Primary Contact / Guardian Phone *</label>
+<div class="flex rounded-lg overflow-hidden bg-surface-container-low focus-within:ring-2 focus-within:ring-primary/30">
+<span class="inline-flex items-center px-3.5 bg-surface-container text-on-surface-variant font-label-md text-label-md font-semibold font-mono">
+                  🇪🇹 +251
+                </span>
+<input class="w-full h-11 px-3 bg-transparent text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none font-mono" placeholder="911 234 567" type="tel" value="923 881 902"/>
+</div>
+</div>
+<!-- Institutional Email -->
+<div class="md:col-span-2 flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold flex items-center justify-between">
+<span>Institutional Google / Microsoft Workspace Email</span>
+<span class="text-on-surface-variant font-body-sm text-[11px]">Synced to National Academic Domain</span>
+</label>
+<div class="relative">
+<input class="w-full h-11 px-3.5 rounded-lg bg-surface-container text-on-surface font-body-md text-body-md font-mono focus:outline-none" id="institutionalEmail" placeholder="you@school.edu.et" required="" type="email"/>
+<span class="material-symbols-outlined absolute right-3 top-3 text-[18px] text-tertiary">check_circle</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Step 3: Academic / Institutional Placement -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label-sm text-label-sm font-bold">3</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Academic Branch & Classroom Placement</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Assign student to specific regional campus, grade batch, and homeroom section.</p>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-surface-container text-on-surface-variant font-label-sm">AY 2016-2017 E.C.</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-space-xs">
+<!-- Campus / Branch -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">School Branch / Campus *</label>
+<div class="relative">
+<select class="w-full h-11 px-3.5 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md appearance-none focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all cursor-pointer">
+<option selected="" value="aa_central">Addis Ababa Central Campus (Bole Sub-City)</option>
+<option value="aa_yeka">Addis Ababa Yeka Branch</option>
+<option value="hawassa">Hawassa Model Secondary School</option>
+<option value="mekelle">Mekelle Academy Campus</option>
+<option value="bahirdar">Bahir Dar Comprehensive Branch</option>
+<option value="adama">Adama Science & Tech Hub</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 text-[20px] text-outline pointer-events-none">domain</span>
+</div>
+</div>
+<!-- Academic Year -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">Academic Enrollment Year *</label>
+<div class="relative">
+<select class="w-full h-11 px-3.5 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md appearance-none focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all cursor-pointer">
+<option selected="" value="2016_2017">2016 / 2017 E.C. (2024 / 2025 G.C.) - Current</option>
+<option value="2017_2018">2017 / 2018 E.C. (Advance Registration)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 text-[20px] text-outline pointer-events-none">calendar_month</span>
+</div>
+</div>
+<!-- Grade Level / Stream -->
+<div class="contents" id="studentPlacementFields">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">Grade Level / Academic Stream *</label>
+<div class="relative">
+<select class="w-full h-11 px-3.5 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md appearance-none focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all cursor-pointer" id="gradeSelect" required="">
+<option disabled="" selected="" value="">Select a grade...</option>
+<option value="9">Grade 9 (General Secondary)</option>
+<option value="10">Grade 10 (National Matriculation Prep)</option>
+<option value="11_nat">Grade 11 - Natural Science (STEM)</option>
+<option value="11_soc">Grade 11 - Social Science & Humanities</option>
+<option value="12_nat">Grade 12 - Natural Science (STEM)</option>
+<option value="12_soc">Grade 12 - Social Science & Humanities</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 text-[20px] text-outline pointer-events-none">stairs</span>
+</div>
+</div>
+<!-- Section / Homeroom -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">Section / Homeroom Assignment *</label>
+<div class="relative">
+<select class="w-full h-11 px-3.5 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md appearance-none focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all cursor-pointer" id="sectionSelect" required="">
+<option disabled="" selected="" value="">Choose a grade first</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 text-[20px] text-outline pointer-events-none">groups</span>
+</div>
+</div>
+</div>
+<div class="hidden md:col-span-2 flex flex-col gap-1.5" id="employeeIdField">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold" for="employeeId">Employee ID *</label>
+<input class="w-full h-11 px-3.5 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all font-mono" id="employeeId" placeholder="Enter your institutional employee ID" type="text"/>
+</div>
+</div>
+</section>
+<!-- Step 4: Account Security & Temporary Credentials -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label-sm text-label-sm font-bold">4</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Account Security & Credential Issuance</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Provide temporary cryptographic access tokens and initial setup credentials.</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary text-[22px]">key</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-md">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Auto-generated Username -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">System Username (Canonical)</label>
+<div class="relative">
+<input class="w-full h-11 px-3.5 rounded-lg bg-surface-container-lowest text-on-surface font-mono font-medium text-body-md focus:outline-none shadow-xs" id="usernamePreview" placeholder="Generated from your name" required="" type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-3 text-[18px] text-outline">alternate_email</span>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Generated according to FDRE MoE standard nomenclature.</span>
+</div>
+<!-- Temporary Password with Generator -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold">Initial Temporary Password</label>
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold flex items-center gap-1" id="btnGenPassword" type="button">
+<span class="material-symbols-outlined text-[14px]">autorenew</span>
+<span>Generate New</span>
+</button>
+</div>
+<div class="relative flex items-center">
+<input class="w-full h-11 px-3.5 pr-20 rounded-lg bg-surface-container-lowest text-on-surface font-mono font-medium text-body-md focus:outline-none shadow-xs" autocomplete="new-password" id="tempPassword" placeholder="Generate a secure password" readonly="" type="text"/>
+<button class="absolute right-2 px-2.5 py-1 rounded bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface font-label-sm text-[12px] flex items-center gap-1 transition-colors" id="btnCopyPass" type="button">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+<span>Copy</span>
+</button>
+</div>
+<span class="font-body-sm text-[11px] text-tertiary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Meets Ethiopian Institutional Security Standards (12+ chars, special)</span>
+</span>
+</div>
+</div>
+<!-- Toggles and Security Checks -->
+<div class="pt-space-sm border-t border-surface-container space-y-3">
+<label class="flex items-start gap-space-sm cursor-pointer select-none">
+<input checked="" class="mt-1 w-4 h-4 rounded text-primary focus:ring-primary/30 accent-primary cursor-pointer" type="checkbox"/>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold block">Force password reset on first login</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">The user will be prompted immediately to set a private credential upon entering the national portal.</span>
+</div>
+</label>
+<label class="flex items-start gap-space-sm cursor-pointer select-none">
+<input checked="" class="mt-1 w-4 h-4 rounded text-primary focus:ring-primary/30 accent-primary cursor-pointer" type="checkbox"/>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold block">Automatic Notification Dispatch (SMS & Email)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Transmit login credentials securely to the parent phone (+251 923 881 902) via Ethio Telecom SMS gateway.</span>
+</div>
+</label>
+<label class="flex items-start gap-space-sm cursor-pointer select-none">
+<input class="mt-1 w-4 h-4 rounded text-primary focus:ring-primary/30 accent-primary cursor-pointer" type="checkbox"/>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold block">Enable Biometric & Smart Card Kiosk Authentication</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Enroll credentials into the campus gate turnstiles and library check-in terminals.</span>
+</div>
+</label>
+</div>
+</div>
+</section>
+<!-- Form Actions Footer -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm w-full sm:w-auto">
+<button class="w-full sm:w-auto px-space-lg py-3 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg font-medium transition-colors" type="button">
+              Cancel
+            </button>
+<button class="w-full sm:w-auto px-space-lg py-3 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-lg text-label-lg font-medium transition-colors flex items-center justify-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[18px]">bookmark</span>
+<span>Save as Draft</span>
+</button>
+</div>
+<button class="w-full sm:w-auto px-8 py-3 rounded-lg bg-primary-container text-on-primary hover:bg-primary font-label-lg text-label-lg font-semibold flex items-center justify-center gap-space-sm shadow-md transition-all" id="btnSubmitForm" type="submit">
+<span>Create & Provision Account</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</form>
+<!-- RIGHT COLUMN: Supporting Panels & Context (4 Cols) -->
+<aside class="lg:col-span-4 flex flex-col gap-space-lg">
+<!-- Panel 1: Institutional Capacity Stats -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Institutional Capacity</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Campus Quota</span>
+</div>
+<!-- Students progress -->
+<div class="space-y-1.5">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="text-on-surface font-medium">Registered Students</span>
+<span class="text-primary font-semibold font-mono">1,420 / 1,500 <span class="text-on-surface-variant font-normal">(94.6%)</span></span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary-container rounded-full transition-all duration-500" style="width: 94.6%;"></div>
+</div>
+<p class="font-body-sm text-[11px] text-on-surface-variant">80 student seats remaining in Addis Ababa Central Campus.</p>
+</div>
+<!-- Teachers progress -->
+<div class="space-y-1.5 pt-space-xs">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="text-on-surface font-medium">Teaching Faculty</span>
+<span class="text-tertiary font-semibold font-mono">86 / 90 <span class="text-on-surface-variant font-normal">(95.5%)</span></span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-tertiary-container rounded-full transition-all duration-500" style="width: 95.5%;"></div>
+</div>
+<p class="font-body-sm text-[11px] text-on-surface-variant">4 teacher positions vacant across STEM departments.</p>
+</div>
+<!-- Admin seats progress -->
+<div class="space-y-1.5 pt-space-xs">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="text-on-surface font-medium">Administrative Seats</span>
+<span class="text-secondary font-semibold font-mono">12 / 15 <span class="text-on-surface-variant font-normal">(80%)</span></span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-secondary rounded-full transition-all duration-500" style="width: 80%;"></div>
+</div>
+<p class="font-body-sm text-[11px] text-on-surface-variant">3 registrar and dean administrative tokens available.</p>
+</div>
+<!-- Live Telemetry Inline SVG visual -->
+<div class="mt-space-xs p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface">Cloud Directory Sync</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">Ping: 18ms</span>
+</div>
+</div>
+<!-- Panel 2: Recently Registered Accounts -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Recently Created Today</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Last 4 credential issuances</p>
+</div>
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold" type="button">View Log</button>
+</div>
+<div class="flex flex-col divide-y divide-surface-container-high">
+<!-- Account 1 -->
+<div class="py-3 first:pt-0 last:pb-0 flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed font-semibold text-[13px] shrink-0">
+                  AT
+                </div>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg font-semibold text-on-surface truncate">Almaz Tadesse</div>
+<div class="font-body-sm text-[12px] text-on-surface-variant truncate">Teacher • Mathematics</div>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-tertiary-fixed text-on-tertiary-fixed-variant shrink-0">Active</span>
+</div>
+<!-- Account 2 -->
+<div class="py-3 first:pt-0 last:pb-0 flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-semibold text-[13px] shrink-0">
+                  YB
+                </div>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg font-semibold text-on-surface truncate">Yonas Bekele</div>
+<div class="font-body-sm text-[12px] text-on-surface-variant truncate">Student • Grade 11-A</div>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-secondary-container text-on-secondary-container shrink-0">Pending Login</span>
+</div>
+<!-- Account 3 -->
+<div class="py-3 first:pt-0 last:pb-0 flex items-center justify-between gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface font-semibold text-[13px] shrink-0">
+                BG
+              </div>
+<div class="min-w-0 flex-1">
+<div class="font-label-lg text-label-lg font-semibold text-on-surface truncate">Bethlehem Girma</div>
+<div class="font-body-sm text-[12px] text-on-surface-variant truncate">Admin Assistant • Records</div>
+</div>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-tertiary-fixed text-on-tertiary-fixed-variant shrink-0">Active</span>
+</div>
+<!-- Account 4 -->
+<div class="py-3 first:pt-0 last:pb-0 flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-semibold text-[13px] shrink-0">
+                  AT
+                </div>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg font-semibold text-on-surface truncate">Abel Tesfaye</div>
+<div class="font-body-sm text-[12px] text-on-surface-variant truncate">Student • Grade 9-C</div>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-secondary-container text-on-secondary-container shrink-0">Pending Login</span>
+</div>
+</div>
+</div>
+<!-- Panel 3: Provisioning Guidelines & MoE Policy -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm text-primary">
+<span class="material-symbols-outlined text-[22px]">policy</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Provisioning Protocols</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Accounts created on this server strictly adhere to FDRE Ministry of Education Digital Policy No. 2023/18.
+          </p>
+<ul class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface">
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-[18px] shrink-0 mt-0.5">verified</span>
+<span><strong>FAYDA ID Binding:</strong> Every profile must be mapped to a genuine biometric citizen ID.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-[18px] shrink-0 mt-0.5">verified</span>
+<span><strong>Guardian Notification:</strong> Parent phone numbers receive auto-generated SMS authentication credentials.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-[18px] shrink-0 mt-0.5">verified</span>
+<span><strong>Audit Telemetry:</strong> All registrar creations are stored immutably on the regional ledger.</span>
+</li>
+</ul>
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">help_center</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">Need Registrar Assistance?</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">MoE Helpdesk: 8335 (Toll-Free in Ethiopia)</span>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div>
+</div>
+<script>
+  const form = document.getElementById('registrationForm');
+  const submitBtn = document.getElementById('btnSubmitForm');
+  const statusBox = document.getElementById('registrationStatus');
+  const nameInput = document.getElementById('nameEnglish');
+  const usernameInput = document.getElementById('usernamePreview');
+  const passwordInput = document.getElementById('tempPassword');
+  const emailInput = document.getElementById('institutionalEmail');
+  const gradeSelect = document.getElementById('gradeSelect');
+  const sectionSelect = document.getElementById('sectionSelect');
+  const studentPlacement = document.getElementById('studentPlacementFields');
+  const faydaField = document.getElementById('faydaField');
+  const faydaInput = document.getElementById('faydaId');
+  const employeeField = document.getElementById('employeeIdField');
+  const employeeInput = document.getElementById('employeeId');
+  const roleCards = document.querySelectorAll('.role-card');
+  const registeredSections = [];
+
+  function selectedRole() {
+    return document.querySelector('input[name="account_role"]:checked')?.value || 'student';
+  }
+
+  function showMessage(message, success) {
+    statusBox.textContent = message;
+    statusBox.className = success
+      ? 'p-space-sm rounded-lg bg-tertiary-container/20 text-tertiary font-label-md text-label-md'
+      : 'p-space-sm rounded-lg bg-error-container text-on-error-container font-label-md text-label-md';
+  }
+
+  function updateRoleFields() {
+    const isStudent = selectedRole() === 'student';
+    studentPlacement.classList.toggle('hidden', !isStudent);
+    faydaField.classList.toggle('hidden', !isStudent);
+    employeeField.classList.toggle('hidden', isStudent);
+    gradeSelect.disabled = !isStudent;
+    gradeSelect.required = isStudent;
+    sectionSelect.required = isStudent;
+    faydaInput.required = isStudent;
+    faydaInput.disabled = !isStudent;
+    employeeInput.required = !isStudent;
+    employeeInput.disabled = isStudent;
+    if (isStudent) updateSections();
+    else sectionSelect.disabled = true;
+    updateNomenclature();
+  }
+
+  function updateSections() {
+    const matching = registeredSections.filter(section => section.grade === gradeSelect.value);
+    sectionSelect.replaceChildren();
+    const placeholder = document.createElement('option');
+    placeholder.disabled = true;
+    placeholder.selected = true;
+    placeholder.value = '';
+    placeholder.textContent = matching.length ? 'Select a section...' : 'No active sections configured';
+    sectionSelect.appendChild(placeholder);
+    matching.forEach(section => {
+      const option = document.createElement('option');
+      option.value = String(section.id);
+      option.dataset.sectionName = section.section_name;
+      option.textContent = `Section ${section.section_name}`;
+      sectionSelect.appendChild(option);
+    });
+    sectionSelect.disabled = selectedRole() !== 'student' || matching.length === 0;
+    updateNomenclature();
+  }
+
+  async function loadSections() {
+    const response = await fetch('/api/auth/registration-options', { credentials: 'same-origin' });
+    if (!response.ok) throw new Error('Unable to load current class sections.');
+    const result = await response.json();
+    registeredSections.push(...result.sections);
+    updateSections();
+  }
+
+  function updateNomenclature() {
+    const parts = nameInput.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    if (parts.length < 2) return;
+    const roleSuffix = selectedRole() === 'student'
+      ? `.${(sectionSelect.selectedOptions[0]?.dataset.sectionName || '').replace(/[^a-z0-9]/gi, '').toLowerCase()}`
+      : '';
+    const generated = `${parts[0]}.${parts[1][0]}${roleSuffix}`;
+    if (!usernameInput.matches(':focus') || !usernameInput.value) usernameInput.value = generated;
+  }
+
+  roleCards.forEach(card => {
+    card.addEventListener('click', () => {
+      roleCards.forEach(item => {
+        item.classList.remove('border-primary-container', 'bg-surface-container-low');
+        item.classList.add('border-surface-container', 'bg-surface-container-lowest');
+        const indicator = item.querySelector('.role-check-indicator');
+        if (indicator) {
+          indicator.classList.remove('bg-primary', 'text-on-primary');
+          indicator.classList.add('bg-surface-container-high', 'text-transparent');
+        }
+      });
+      card.classList.remove('border-surface-container', 'bg-surface-container-lowest');
+      card.classList.add('border-primary-container', 'bg-surface-container-low');
+      const indicator = card.querySelector('.role-check-indicator');
+      if (indicator) {
+        indicator.classList.remove('bg-surface-container-high', 'text-transparent');
+        indicator.classList.add('bg-primary', 'text-on-primary');
+      }
+      const radio = card.querySelector('input[type="radio"]');
+      if (radio) radio.checked = true;
+      updateRoleFields();
+    });
+  });
+
+  gradeSelect.addEventListener('change', updateSections);
+  sectionSelect.addEventListener('change', updateNomenclature);
+  nameInput.addEventListener('input', updateNomenclature);
+  usernameInput.addEventListener('input', () => { statusBox.classList.add('hidden'); });
+
+  const btnEc = document.getElementById('btnCalEc');
+  const btnGc = document.getElementById('btnCalGc');
+  if (btnEc && btnGc) {
+    btnEc.addEventListener('click', () => {
+      btnEc.classList.add('bg-primary', 'text-on-primary', 'font-semibold', 'shadow-xs');
+      btnEc.classList.remove('text-on-surface-variant', 'font-medium');
+      btnGc.classList.remove('bg-primary', 'text-on-primary', 'font-semibold', 'shadow-xs');
+      btnGc.classList.add('text-on-surface-variant', 'font-medium');
+    });
+    btnGc.addEventListener('click', () => {
+      btnGc.classList.add('bg-primary', 'text-on-primary', 'font-semibold', 'shadow-xs');
+      btnGc.classList.remove('text-on-surface-variant', 'font-medium');
+      btnEc.classList.remove('bg-primary', 'text-on-primary', 'font-semibold', 'shadow-xs');
+      btnEc.classList.add('text-on-surface-variant', 'font-medium');
+    });
+  }
+
+  document.getElementById('btnGenPassword').addEventListener('click', () => {
+    const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%';
+    const randomValues = new Uint32Array(20);
+    crypto.getRandomValues(randomValues);
+    passwordInput.value = Array.from(randomValues, value => alphabet[value % alphabet.length]).join('');
+    document.getElementById('btnGenPassword').querySelector('span:last-child').textContent = 'Generated';
+  });
+
+  document.getElementById('btnCopyPass').addEventListener('click', async () => {
+    if (!passwordInput.value) {
+      showMessage('Generate a password before copying it.', false);
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(passwordInput.value);
+      document.getElementById('btnCopyPass').querySelector('span:last-child').textContent = 'Copied!';
+    } catch {
+      showMessage('Clipboard access was denied by the browser.', false);
+    }
+  });
+
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    if (passwordInput.value.length < 12) {
+      showMessage('Generate a password of at least 12 characters.', false);
+      return;
+    }
+
+    const role = selectedRole();
+    const payload = {
+      full_name: nameInput.value,
+      full_name_amharic: document.getElementById('nameAmharic').value,
+      username: usernameInput.value,
+      email: emailInput.value,
+      password: passwordInput.value,
+      role
+    };
+    if (role === 'student') {
+      payload.fayda_id = faydaInput.value;
+      payload.grade = gradeSelect.value;
+      payload.section_id = sectionSelect.value;
+    } else {
+      payload.employee_id = employeeInput.value;
+    }
+
+    const originalContent = submitBtn.innerHTML;
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = '<span class="material-symbols-outlined animate-spin text-[18px]">progress_activity</span><span>Creating account...</span>';
+    statusBox.classList.add('hidden');
+    try {
+      const csrfResponse = await fetch('/api/auth/csrf', { credentials: 'same-origin' });
+      if (!csrfResponse.ok) throw new Error('Unable to prepare a secure registration request.');
+      const { csrf_token: csrfToken } = await csrfResponse.json();
+      const response = await fetch('/api/auth/register', {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: {
+          'Content-Type': 'application/json',
+          'X-CSRF-Token': csrfToken
+        },
+        body: JSON.stringify(payload)
+      });
+      const result = await response.json();
+      if (result.account_created && result.redirect_url) {
+        showMessage(result.error, false);
+        window.setTimeout(() => window.location.assign(result.redirect_url), 1400);
+        return;
+      }
+      if (!response.ok) throw new Error(result.error || 'Unable to create the account.');
+      showMessage(result.message, true);
+      window.setTimeout(() => window.location.assign(result.redirect_url), 700);
+    } catch (error) {
+      showMessage(error.message || 'The registration request failed. Please try again.', false);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalContent;
+    }
+  });
+
+  updateRoleFields();
+  loadSections().catch(error => showMessage(error.message, false));
+</script></main><footer class="w-full bg-surface-container-low mt-space-xl py-space-lg"><div class="w-full px-margin flex flex-col sm:flex-row items-center justify-between gap-space-md text-on-surface-variant"><div class="flex items-center gap-space-sm font-body-sm text-body-sm"><span class="font-headline-sm text-headline-sm text-on-surface">E-School Ethiopia</span><span>|</span><span>Version 1.0</span></div><div class="font-body-sm text-body-sm">© 2024 Federal Democratic Republic of Ethiopia Ministry of Education. All rights reserved.</div></div></footer></body></html>

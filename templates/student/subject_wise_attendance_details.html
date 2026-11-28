@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-tint":"#0053db","tertiary":"#006329","error":"#ba1a1a","on-tertiary-fixed":"#002109","primary-fixed-dim":"#b4c5ff","inverse-on-surface":"#ecf1ff","on-background":"#111c2d","surface-bright":"#f9f9ff","outline-variant":"#c3c6d7","surface-container":"#e7eeff","on-primary":"#ffffff","primary":"#004ac6","tertiary-container":"#007f36","on-surface-variant":"#434655","surface":"#f9f9ff","secondary-fixed":"#dae2fd","secondary":"#565e74","on-tertiary-container":"#c7ffca","tertiary-fixed":"#7ffc97","surface-container-low":"#f0f3ff","inverse-primary":"#b4c5ff","on-tertiary":"#ffffff","on-secondary-fixed-variant":"#3f465c","primary-fixed":"#dbe1ff","surface-container-lowest":"#ffffff","inverse-surface":"#263143","secondary-fixed-dim":"#bec6e0","on-error-container":"#93000a","outline":"#737686","on-secondary-fixed":"#131b2e","tertiary-fixed-dim":"#62df7d","error-container":"#ffdad6","on-secondary":"#ffffff","on-primary-fixed":"#00174b","surface-container-highest":"#d8e3fb","surface-container-high":"#dee8ff","on-secondary-container":"#5c647a","on-primary-container":"#eeefff","surface-variant":"#d8e3fb","secondary-container":"#dae2fd","on-error":"#ffffff","on-surface":"#111c2d","primary-container":"#2563eb","surface-dim":"#cfdaf2","on-tertiary-fixed-variant":"#005320","background":"#f9f9ff","on-primary-fixed-variant":"#003ea8"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.5rem","space-md":"1rem","space-xl":"2rem","margin-mobile":"1rem","margin":"2rem","space-sm":"0.5rem","space-lg":"1.5rem","space-xs":"0.25rem","gutter-mobile":"1rem"},"fontFamily":{"headline-md":["Inter"],"display-lg":["Inter"],"headline-lg-mobile":["Inter"],"headline-sm":["Inter"],"display-lg-mobile":["Inter"],"headline-lg":["Inter"],"body-md":["Inter"],"label-md":["Inter"],"body-lg":["Inter"],"label-sm":["Inter"],"label-lg":["Inter"],"body-sm":["Inter"]},"fontSize":{"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"display-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-sm":["16px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"600"}],"display-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-lg":["30px",{"lineHeight":"38px","letterSpacing":"-0.015em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.03em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"500"}],"body-sm":["12px",{"lineHeight":"16px","letterSpacing":"0em","fontWeight":"400"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col justify-between py-space-lg"><div class="px-space-lg"><div class="flex items-center justify-between mb-space-xl"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">school</span></div><span class="font-headline-sm text-headline-sm text-on-surface">E-School</span></div><span class="px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">STUDENT PORTAL</span></div><div class="mb-space-sm px-space-sm font-label-sm text-label-sm text-on-surface-variant uppercase">STUDENT PORTAL</div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-lg"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="student-dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Dashboard</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm transition-colors bg-primary-container text-on-primary-container font-bold rounded-lg" data-path="student-subjects" href="#"><span class="material-symbols-outlined text-[20px]">fact_check</span><span>Subject Attendance</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="student-slips" href="#"><span class="material-symbols-outlined text-[20px]">assignment_turned_in</span><span>Absence &amp; Gate Slips</span></a></nav></div><div class="px-space-lg pt-space-md border-t border-outline-variant flex flex-col gap-space-md"><div class="flex items-center justify-between px-space-sm py-space-xs rounded-lg bg-surface-container-low"><span class="font-label-md text-label-md text-on-surface">Term I • 2017 E.C.</span><span class="px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">Active</span></div><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-error hover:bg-error-container hover:text-on-error-container transition-colors" data-path="logout" href="#"><span class="material-symbols-outlined text-[20px]">logout</span><span>Logout</span></a></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest border-b border-outline-variant z-40 px-margin flex items-center justify-between"><div class="flex items-center gap-space-lg"><div><div class="font-headline-sm text-headline-sm text-on-surface">Addis Ababa Central Academy</div><div class="font-body-sm text-body-sm text-on-surface-variant">Bole Sub-City Campus</div></div><span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm"><span class="w-2 h-2 rounded-full bg-tertiary"></span>SYSTEM LIVE</span><div class="hidden xl:flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><span class="material-symbols-outlined text-[16px]">calendar_today</span><span>Tikimt 14, 2017 E.C. (Oct 24, 2024)</span></div></div><div class="flex items-center gap-space-md"><button class="relative p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="flex items-center gap-space-sm pl-space-md border-l border-outline-variant"><div class="text-right hidden sm:block"><div class="font-label-lg text-label-lg text-on-surface">Dawit Haile Selassie</div><div class="font-body-sm text-body-sm text-on-surface-variant">Grade 10 - Section B • ETH-SIS-2024-8841</div></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 bg-surface w-full px-margin py-space-lg"><div class="flex flex-col w-full gap-space-xl">
+<!-- 1. Page Header -->
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant">
+<span>Student Portal</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-primary font-label-lg text-label-lg">Subject Attendance</span>
+</div>
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Subject-Wise Attendance Details</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Review your attendance breakdown across all enrolled Grade 10 - Section B subjects.
+        </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-lowest shadow-sm font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary">badge</span>
+<span>Dawit Haile Selassie (ETH-SIS-2024-8841)</span>
+</span>
+<span class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span>2017 E.C. Semester I</span>
+</span>
+<span class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">menu_book</span>
+<span>6 Enrolled Subjects</span>
+</span>
+</div>
+</div>
+</section>
+<!-- 2. Summary Strip (3 cards) -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Highest Attendance -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-lg shadow-sm flex items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Highest Attendance</span>
+<div class="font-headline-md text-headline-md text-on-surface truncate">General Biology</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-display-lg text-display-lg text-tertiary">100%</span>
+<span class="px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">22/22 sessions</span>
+</div>
+</div>
+<div class="shrink-0 w-16 h-16 flex items-center justify-center relative">
+<svg class="w-16 h-16 -rotate-90 text-tertiary" viewbox="0 0 64 64">
+<circle cx="32" cy="32" fill="none" r="26" stroke="currentColor" stroke-opacity="0.15" stroke-width="6"></circle>
+<circle cx="32" cy="32" fill="none" r="26" stroke="currentColor" stroke-dasharray="163.36" stroke-dashoffset="0" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<span class="material-symbols-outlined absolute text-tertiary text-[22px]" style="font-variation-settings: 'FILL' 1;">emoji_events</span>
+</div>
+</div>
+<!-- Lowest Attendance -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-lg shadow-sm flex items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Lowest Attendance</span>
+<div class="font-headline-md text-headline-md text-on-surface truncate">Physics</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-display-lg text-display-lg text-error">90.9%</span>
+<span class="px-space-sm py-space-xs rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">20/22 sessions</span>
+</div>
+</div>
+<div class="shrink-0 w-16 h-16 flex items-center justify-center relative">
+<svg class="w-16 h-16 -rotate-90 text-error" viewbox="0 0 64 64">
+<circle cx="32" cy="32" fill="none" r="26" stroke="currentColor" stroke-opacity="0.15" stroke-width="6"></circle>
+<circle cx="32" cy="32" fill="none" r="26" stroke="currentColor" stroke-dasharray="163.36" stroke-dashoffset="14.86" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<span class="material-symbols-outlined absolute text-error text-[22px]" style="font-variation-settings: 'FILL' 1;">trending_down</span>
+</div>
+</div>
+<!-- Average Subject Rate -->
+<div class="relative overflow-hidden rounded-xl bg-primary p-space-lg shadow-md flex items-center justify-between gap-space-md text-on-primary">
+<div class="flex flex-col gap-space-xs min-w-0">
+<span class="font-label-sm text-label-sm text-on-primary-container uppercase">Average Subject Rate</span>
+<div class="font-headline-md text-headline-md text-on-primary truncate">All 6 Subjects</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-display-lg text-display-lg text-on-primary">96.2%</span>
+<span class="px-space-sm py-space-xs rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm">On Track</span>
+</div>
+</div>
+<div class="shrink-0 w-16 h-16 flex items-center justify-center relative">
+<svg class="w-16 h-16 -rotate-90 text-on-primary" viewbox="0 0 64 64">
+<circle cx="32" cy="32" fill="none" r="26" stroke="currentColor" stroke-opacity="0.2" stroke-width="6"></circle>
+<circle cx="32" cy="32" fill="none" r="26" stroke="currentColor" stroke-dasharray="163.36" stroke-dashoffset="6.2" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<span class="material-symbols-outlined absolute text-on-primary text-[22px]" style="font-variation-settings: 'FILL' 1;">analytics</span>
+</div>
+</div>
+</section>
+<!-- 3. Subject Attendance Cards / Grid (6 enrolled subjects) -->
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-high font-label-sm text-label-sm text-on-surface">01</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Enrolled Subjects Breakdown</h2>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Select a subject to inspect its session log</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-space-lg" id="subject-grid">
+<!-- Card 1: General Biology (Active by default) -->
+<article class="subject-card rounded-xl bg-surface-container-lowest p-space-lg shadow-md flex flex-col justify-between gap-space-md transition-transform hover:-translate-y-0.5 cursor-pointer" data-subject-id="biology">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">biotech</span>
+</div>
+<div class="min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">General Biology</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Ms. Rahel Tadesse</p>
+</div>
+</div>
+<span class="px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm shrink-0">100%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-tertiary rounded-full" style="width: 100%"></div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs pt-space-xs">
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface">22 Present</span>
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant">0 Late</span>
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant">0 Absent</span>
+</div>
+</div>
+<button class="w-full py-space-sm px-space-md rounded-lg bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-colors" onclick="selectSubject('biology')" type="button">
+<span>View Session Log</span>
+<span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+</button>
+</article>
+<!-- Card 2: Chemistry -->
+<article class="subject-card rounded-xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col justify-between gap-space-md transition-transform hover:-translate-y-0.5 cursor-pointer" data-subject-id="chemistry">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed text-on-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">science</span>
+</div>
+<div class="min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Chemistry</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Mr. Solomon Bekele</p>
+</div>
+</div>
+<span class="px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm shrink-0">95.5%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 95.5%"></div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs pt-space-xs">
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface">21 Present</span>
+<span class="px-space-sm py-space-xs rounded-lg bg-secondary-fixed font-label-sm text-label-sm text-on-secondary-fixed">1 Late</span>
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant">0 Absent</span>
+</div>
+</div>
+<button class="w-full py-space-sm px-space-md rounded-lg bg-surface-container-high text-on-surface hover:bg-primary hover:text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-colors" onclick="selectSubject('chemistry')" type="button">
+<span>View Session Log</span>
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</article>
+<!-- Card 3: Mathematics -->
+<article class="subject-card rounded-xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col justify-between gap-space-md transition-transform hover:-translate-y-0.5 cursor-pointer" data-subject-id="mathematics">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">calculate</span>
+</div>
+<div class="min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Mathematics</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Mr. Abebe Kebede</p>
+</div>
+</div>
+<span class="px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm shrink-0">100%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-tertiary rounded-full" style="width: 100%"></div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs pt-space-xs">
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface">22 Present</span>
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant">0 Late</span>
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant">0 Absent</span>
+</div>
+</div>
+<button class="w-full py-space-sm px-space-md rounded-lg bg-surface-container-high text-on-surface hover:bg-primary hover:text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-colors" onclick="selectSubject('mathematics')" type="button">
+<span>View Session Log</span>
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</article>
+<!-- Card 4: English Language -->
+<article class="subject-card rounded-xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col justify-between gap-space-md transition-transform hover:-translate-y-0.5 cursor-pointer" data-subject-id="english">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed text-on-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">translate</span>
+</div>
+<div class="min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">English Language</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Ms. Tigist Hailu</p>
+</div>
+</div>
+<span class="px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm shrink-0">95.5%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 95.5%"></div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs pt-space-xs">
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface">21 Present</span>
+<span class="px-space-sm py-space-xs rounded-lg bg-secondary-fixed font-label-sm text-label-sm text-on-secondary-fixed">1 Late</span>
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant">0 Absent</span>
+</div>
+</div>
+<button class="w-full py-space-sm px-space-md rounded-lg bg-surface-container-high text-on-surface hover:bg-primary hover:text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-colors" onclick="selectSubject('english')" type="button">
+<span>View Session Log</span>
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</article>
+<!-- Card 5: Physics -->
+<article class="subject-card rounded-xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col justify-between gap-space-md transition-transform hover:-translate-y-0.5 cursor-pointer" data-subject-id="physics">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-lg bg-error-container text-on-error-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+</div>
+<div class="min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Physics</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Mr. Dawit Tadesse</p>
+</div>
+</div>
+<span class="px-space-sm py-space-xs rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm shrink-0">90.9%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-error rounded-full" style="width: 90.9%"></div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs pt-space-xs">
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface">20 Present</span>
+<span class="px-space-sm py-space-xs rounded-lg bg-error-container font-label-sm text-label-sm text-on-error-container">2 Late</span>
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant">0 Absent</span>
+</div>
+</div>
+<button class="w-full py-space-sm px-space-md rounded-lg bg-surface-container-high text-on-surface hover:bg-primary hover:text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-colors" onclick="selectSubject('physics')" type="button">
+<span>View Session Log</span>
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</article>
+<!-- Card 6: Civics & Ethical Education -->
+<article class="subject-card rounded-xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col justify-between gap-space-md transition-transform hover:-translate-y-0.5 cursor-pointer" data-subject-id="civics">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed text-on-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">balance</span>
+</div>
+<div class="min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Civics &amp; Ethical Education</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Ms. Bethlehem Girma</p>
+</div>
+</div>
+<span class="px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm shrink-0">95.5%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 95.5%"></div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs pt-space-xs">
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface">21 Present</span>
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant">0 Late</span>
+<span class="px-space-sm py-space-xs rounded-lg bg-secondary-fixed font-label-sm text-label-sm text-on-secondary-fixed">1 Excused</span>
+</div>
+</div>
+<button class="w-full py-space-sm px-space-md rounded-lg bg-surface-container-high text-on-surface hover:bg-primary hover:text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-colors" onclick="selectSubject('civics')" type="button">
+<span>View Session Log</span>
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</article>
+</div>
+</section>
+<!-- 4. Selected Subject Session Log Table -->
+<section class="flex flex-col gap-space-md" id="session-log-section">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-sm py-space-xs rounded-lg bg-surface-container-high font-label-sm text-label-sm text-on-surface">02</span>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface" id="log-title">Session Log: General Biology</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="log-subtitle">Instructor: Ms. Rahel Tadesse • Showing recent 5 of 22 recorded sessions</p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-space-md py-space-xs rounded-full bg-surface-container-lowest shadow-sm font-label-md text-label-md text-on-surface-variant">
+          Grade 10 - Section B
+        </span>
+</div>
+</div>
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="py-space-md px-space-lg font-label-sm text-label-sm text-on-surface-variant uppercase">Date</th>
+<th class="py-space-md px-space-lg font-label-sm text-label-sm text-on-surface-variant uppercase">Period</th>
+<th class="py-space-md px-space-lg font-label-sm text-label-sm text-on-surface-variant uppercase">Topic / Session</th>
+<th class="py-space-md px-space-lg font-label-sm text-label-sm text-on-surface-variant uppercase">Status</th>
+<th class="py-space-md px-space-lg font-label-sm text-label-sm text-on-surface-variant uppercase">Check-in Time</th>
+<th class="py-space-md px-space-lg font-label-sm text-label-sm text-on-surface-variant uppercase">Recorded By</th>
+</tr>
+</thead>
+<tbody id="session-log-body">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface whitespace-nowrap">Tikimt 14, 2017 E.C.</td>
+<td class="py-space-md px-space-lg font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Period 2 (08:50 - 09:35)</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface">Cellular Respiration &amp; ATP Synthesis</td>
+<td class="py-space-md px-space-lg whitespace-nowrap">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Present
+                </span>
+</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">08:48 AM</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">Ms. Rahel Tadesse</td>
+</tr>
+<tr class="bg-surface-container-low/40 hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface whitespace-nowrap">Tikimt 12, 2017 E.C.</td>
+<td class="py-space-md px-space-lg font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Period 2 (08:50 - 09:35)</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface">Enzyme Kinetics Lab Observation</td>
+<td class="py-space-md px-space-lg whitespace-nowrap">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Present
+                </span>
+</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">08:46 AM</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">Ms. Rahel Tadesse</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface whitespace-nowrap">Tikimt 09, 2017 E.C.</td>
+<td class="py-space-md px-space-lg font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Period 4 (10:40 - 11:25)</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface">Photosynthesis Light-Dependent Reactions</td>
+<td class="py-space-md px-space-lg whitespace-nowrap">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Present
+                </span>
+</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">10:38 AM</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">Ms. Rahel Tadesse</td>
+</tr>
+<tr class="bg-surface-container-low/40 hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface whitespace-nowrap">Tikimt 07, 2017 E.C.</td>
+<td class="py-space-md px-space-lg font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Period 2 (08:50 - 09:35)</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface">Chloroplast Structure &amp; Pigments</td>
+<td class="py-space-md px-space-lg whitespace-nowrap">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Present
+                </span>
+</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">08:49 AM</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">Ms. Rahel Tadesse</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface whitespace-nowrap">Tikimt 04, 2017 E.C.</td>
+<td class="py-space-md px-space-lg font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Period 4 (10:40 - 11:25)</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface">Membrane Transport &amp; Osmosis</td>
+<td class="py-space-md px-space-lg whitespace-nowrap">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Present
+                </span>
+</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">10:37 AM</td>
+<td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">Ms. Rahel Tadesse</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</div>
+<script>
+  const subjectLogs = {
+    biology: {
+      name: "General Biology",
+      teacher: "Ms. Rahel Tadesse",
+      rows: [
+        { date: "Tikimt 14, 2017 E.C.", period: "Period 2 (08:50 - 09:35)", topic: "Cellular Respiration & ATP Synthesis", status: "Present", time: "08:48 AM" },
+        { date: "Tikimt 12, 2017 E.C.", period: "Period 2 (08:50 - 09:35)", topic: "Enzyme Kinetics Lab Observation", status: "Present", time: "08:46 AM" },
+        { date: "Tikimt 09, 2017 E.C.", period: "Period 4 (10:40 - 11:25)", topic: "Photosynthesis Light-Dependent Reactions", status: "Present", time: "10:38 AM" },
+        { date: "Tikimt 07, 2017 E.C.", period: "Period 2 (08:50 - 09:35)", topic: "Chloroplast Structure & Pigments", status: "Present", time: "08:49 AM" },
+        { date: "Tikimt 04, 2017 E.C.", period: "Period 4 (10:40 - 11:25)", topic: "Membrane Transport & Osmosis", status: "Present", time: "10:37 AM" }
+      ]
+    },
+    chemistry: {
+      name: "Chemistry",
+      teacher: "Mr. Solomon Bekele",
+      rows: [
+        { date: "Tikimt 14, 2017 E.C.", period: "Period 1 (08:00 - 08:45)", topic: "Stoichiometry & Limiting Reactants", status: "Present", time: "07:56 AM" },
+        { date: "Tikimt 11, 2017 E.C.", period: "Period 3 (09:50 - 10:35)", topic: "Chemical Bonding & Lewis Structures", status: "Late", time: "09:58 AM" },
+        { date: "Tikimt 08, 2017 E.C.", period: "Period 1 (08:00 - 08:45)", topic: "Periodic Trends & Ionization Energy", status: "Present", time: "07:55 AM" },
+        { date: "Tikimt 05, 2017 E.C.", period: "Period 3 (09:50 - 10:35)", topic: "Acid-Base Titration Prelab", status: "Present", time: "09:47 AM" }
+      ]
+    },
+    mathematics: {
+      name: "Mathematics",
+      teacher: "Mr. Abebe Kebede",
+      rows: [
+        { date: "Tikimt 14, 2017 E.C.", period: "Period 3 (09:50 - 10:35)", topic: "Quadratic Functions & Discriminants", status: "Present", time: "09:48 AM" },
+        { date: "Tikimt 13, 2017 E.C.", period: "Period 1 (08:00 - 08:45)", topic: "Polynomial Division & Remainder Theorem", status: "Present", time: "07:57 AM" },
+        { date: "Tikimt 10, 2017 E.C.", period: "Period 3 (09:50 - 10:35)", topic: "Exponential & Logarithmic Equations", status: "Present", time: "09:49 AM" },
+        { date: "Tikimt 06, 2017 E.C.", period: "Period 1 (08:00 - 08:45)", topic: "Trigonometric Identities Review", status: "Present", time: "07:54 AM" }
+      ]
+    },
+    english: {
+      name: "English Language",
+      teacher: "Ms. Tigist Hailu",
+      rows: [
+        { date: "Tikimt 13, 2017 E.C.", period: "Period 5 (11:30 - 12:15)", topic: "Argumentative Essay Structure", status: "Present", time: "11:28 AM" },
+        { date: "Tikimt 10, 2017 E.C.", period: "Period 2 (08:50 - 09:35)", topic: "Active vs. Passive Voice in Formal Writing", status: "Late", time: "08:57 AM" },
+        { date: "Tikimt 08, 2017 E.C.", period: "Period 5 (11:30 - 12:15)", topic: "Reading Comprehension: African Literature", status: "Present", time: "11:27 AM" },
+        { date: "Tikimt 03, 2017 E.C.", period: "Period 2 (08:50 - 09:35)", topic: "Vocabulary & Contextual Clues", status: "Present", time: "08:48 AM" }
+      ]
+    },
+    physics: {
+      name: "Physics",
+      teacher: "Mr. Dawit Tadesse",
+      rows: [
+        { date: "Tikimt 14, 2017 E.C.", period: "Period 6 (01:30 - 02:15)", topic: "Projectile Motion & Vector Components", status: "Present", time: "01:28 PM" },
+        { date: "Tikimt 11, 2017 E.C.", period: "Period 6 (01:30 - 02:15)", topic: "Newton's Second Law & Friction", status: "Late", time: "01:39 PM" },
+        { date: "Tikimt 07, 2017 E.C.", period: "Period 5 (11:30 - 12:15)", topic: "Uniformly Accelerated Motion Graphs", status: "Late", time: "11:38 AM" },
+        { date: "Tikimt 04, 2017 E.C.", period: "Period 6 (01:30 - 02:15)", topic: "Kinematics Problem Solving", status: "Present", time: "01:26 PM" }
+      ]
+    },
+    civics: {
+      name: "Civics & Ethical Education",
+      teacher: "Ms. Bethlehem Girma",
+      rows: [
+        { date: "Tikimt 13, 2017 E.C.", period: "Period 4 (10:40 - 11:25)", topic: "Constitutionalism & Rule of Law", status: "Present", time: "10:38 AM" },
+        { date: "Tikimt 09, 2017 E.C.", period: "Period 1 (08:00 - 08:45)", topic: "Civic Responsibility & Community Service", status: "Excused", time: "—" },
+        { date: "Tikimt 06, 2017 E.C.", period: "Period 4 (10:40 - 11:25)", topic: "Democratic Governance Principles", status: "Present", time: "10:37 AM" },
+        { date: "Tikimt 02, 2017 E.C.", period: "Period 1 (08:00 - 08:45)", topic: "Ethical Decision Making", status: "Present", time: "07:58 AM" }
+      ]
+    }
+  };
+
+  function getStatusBadge(status) {
+    if (status === "Present") {
+      return '<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Present</span>';
+    }
+    if (status === "Late") {
+      return '<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-error"></span>Late</span>';
+    }
+    if (status === "Excused") {
+      return '<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Excused</span>';
+    }
+    return '<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">Absent</span>';
+  }
+
+  function selectSubject(subjectId) {
+    const data = subjectLogs[subjectId];
+    if (!data) return;
+
+    document.getElementById("log-title").textContent = "Session Log: " + data.name;
+    document.getElementById("log-subtitle").textContent = "Instructor: " + data.teacher + " • Showing recent " + data.rows.length + " of 22 recorded sessions";
+
+    const tbody = document.getElementById("session-log-body");
+    tbody.innerHTML = data.rows.map((row, idx) => {
+      const rowBg = idx % 2 === 1 ? "bg-surface-container-low/40" : "";
+      return `
+        <tr class="${rowBg} hover:bg-surface-container-low transition-colors">
+          <td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface whitespace-nowrap">${row.date}</td>
+          <td class="py-space-md px-space-lg font-label-md text-label-md text-on-surface-variant whitespace-nowrap">${row.period}</td>
+          <td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface">${row.topic}</td>
+          <td class="py-space-md px-space-lg whitespace-nowrap">${getStatusBadge(row.status)}</td>
+          <td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">${row.time}</td>
+          <td class="py-space-md px-space-lg font-body-md text-body-md text-on-surface-variant whitespace-nowrap">${data.teacher}</td>
+        </tr>
+      `;
+    }).join("");
+
+    document.querySelectorAll(".subject-card").forEach((card) => {
+      const btn = card.querySelector("button");
+      const icon = btn.querySelector(".material-symbols-outlined");
+      if (card.dataset.subjectId === subjectId) {
+        card.classList.remove("shadow-sm");
+        card.classList.add("shadow-md");
+        btn.className = "w-full py-space-sm px-space-md rounded-lg bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-colors";
+        icon.textContent = "arrow_downward";
+      } else {
+        card.classList.remove("shadow-md");
+        card.classList.add("shadow-sm");
+        btn.className = "w-full py-space-sm px-space-md rounded-lg bg-surface-container-high text-on-surface hover:bg-primary hover:text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-colors";
+        icon.textContent = "visibility";
+      }
+    });
+
+    document.getElementById("session-log-section").scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+</script></main></div></body></html>
