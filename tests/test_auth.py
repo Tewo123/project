@@ -21,6 +21,7 @@ class AuthenticationTests(unittest.TestCase):
                 "EMAILJS_SERVICE_ID": "test-service",
                 "EMAILJS_TEMPLATE_ID": "test-template",
                 "EMAILJS_PUBLIC_KEY": "test-public-key",
+                "EMAILJS_PRIVATE_KEY": "",
             }
         )
         self.app.add_url_rule(
@@ -166,6 +167,7 @@ class AuthenticationTests(unittest.TestCase):
         self.assertEqual(kwargs["json"]["service_id"], "test-service")
         self.assertEqual(kwargs["json"]["template_id"], "test-template")
         self.assertEqual(kwargs["json"]["user_id"], "test-public-key")
+        self.assertNotIn("accessToken", kwargs["json"])
         template_params = kwargs["json"]["template_params"]
         self.assertEqual(
             set(template_params),
@@ -190,6 +192,15 @@ class AuthenticationTests(unittest.TestCase):
             self.assertNotEqual(verification["code_hash"], self._latest_code())
         finally:
             connection.close()
+
+    def test_emailjs_private_key_is_sent_as_access_token_when_configured(self):
+        self.app.config["EMAILJS_PRIVATE_KEY"] = "test-private-key"
+
+        response = self._post(self.client, "/api/auth/register", self._teacher_payload())
+
+        self.assertEqual(response.status_code, 201, response.get_json())
+        payload = self.mock_email_post.call_args.kwargs["json"]
+        self.assertEqual(payload["accessToken"], "test-private-key")
 
     def test_teacher_registration_and_duplicate_email_or_username(self):
         response = self._post(self.client, "/api/auth/register", self._teacher_payload())

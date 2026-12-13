@@ -17,6 +17,7 @@ from routes.authorization import (
     student_owner_required,
 )
 from services.email_service import EmailDeliveryError, emailjs_configured, send_verification_email
+from services.admin_dashboard import get_admin_dashboard_data
 
 
 auth_bp = Blueprint("auth", __name__)
@@ -566,7 +567,28 @@ def logout_form():
 @auth_bp.get("/admin/dashboard")
 @role_required("admin")
 def administrator_dashboard():
-    return render_template("admin/administrator_dashboard.html")
+    return render_template(
+        "admin/administrator_dashboard.html",
+        **get_admin_dashboard_data(),
+    )
+
+
+@auth_bp.get("/admin/user-management")
+@role_required("admin")
+def admin_user_management():
+    return render_template("admin/user_management.html")
+
+
+@auth_bp.get("/admin/class-sections")
+@role_required("admin")
+def admin_class_sections():
+    return render_template("admin/class_section_management.html")
+
+
+@auth_bp.get("/admin/settings")
+@role_required("admin")
+def admin_settings():
+    return render_template("admin/system_configuration.html")
 
 
 @auth_bp.get("/teacher/dashboard")

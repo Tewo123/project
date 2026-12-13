@@ -42,6 +42,8 @@ def send_verification_email(
             "expiry_minutes": 10,
         },
     }
+    if private_key := config.get("EMAILJS_PRIVATE_KEY"):
+        payload["accessToken"] = private_key
 
     try:
         response = requests.post(EMAILJS_SEND_URL, json=payload, timeout=10)
