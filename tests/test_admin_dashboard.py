@@ -1,8 +1,12 @@
 import re
+import os
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+
+_bootstrap_dir = tempfile.TemporaryDirectory()
+os.environ["DATABASE_PATH"] = str(Path(_bootstrap_dir.name) / "bootstrap.db")
 
 from app import create_app
 from db import connect_db

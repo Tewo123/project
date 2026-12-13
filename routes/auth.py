@@ -18,6 +18,7 @@ from routes.authorization import (
 )
 from services.email_service import EmailDeliveryError, emailjs_configured, send_verification_email
 from services.admin_dashboard import get_admin_dashboard_data
+from services.teacher_dashboard import get_teacher_dashboard_data
 
 
 auth_bp = Blueprint("auth", __name__)
@@ -594,7 +595,10 @@ def admin_settings():
 @auth_bp.get("/teacher/dashboard")
 @role_required("teacher")
 def teacher_dashboard():
-    return render_template("teacher/dashboard.html")
+    return render_template(
+        "teacher/dashboard.html",
+        **get_teacher_dashboard_data(session["user_id"]),
+    )
 
 
 @auth_bp.get("/student/dashboard")
